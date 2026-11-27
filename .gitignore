@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.spice.out
+*.log
+results/netlists/
+results/raw/
+.DS_Store
+results/figures/*.png
