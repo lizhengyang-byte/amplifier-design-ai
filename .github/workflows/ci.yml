@@ -5,6 +5,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   simulate:
     runs-on: ubuntu-latest
@@ -33,3 +36,12 @@ jobs:
             results/metrics.json
             results/device_table.md
             results/figures/*.png
+
+      # 把本次运行生成的指标与波形（svg）回写仓库，README/报告里的图直接可看
+      - name: Commit refreshed results
+        if: always() && github.event_name == 'push'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore(ci): refresh metrics and figures"
+          file_pattern: "results/metrics.json results/device_table.md results/figures/*.svg"
+          skip_dirty_check: false
