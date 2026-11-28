@@ -42,11 +42,12 @@ def demote(text, levels):
 
 
 def fix_links(text):
-    """README 里的链接是相对仓库根写的，拼进 docs/PROJECT_DOC.md 后要换成相对 docs/ 的路径。"""
-    text = re.sub(r"\((?:\\./)?docs/images/", "(images/", text)
-    text = re.sub(r"\((?:\\./)?docs/([A-Za-z0-9_]+\\.md)", r"(\\1", text)
-    text = re.sub(r"(?<!\\.\\./)results/figures/", "../results/figures/", text)
-    text = re.sub(r"\((?:\\./)?results/device_table\\.md", "(../results/device_table.md", text)
+    """README 的链接是相对仓库根写的，拼进 docs/PROJECT_DOC.md 后换成相对 docs/ 的路径。"""
+    text = text.replace("](docs/images/", "](images/")
+    for name in ("spec.md", "design_report.md", "PROJECT_DOC.md", "README.md"):
+        text = text.replace("](docs/%s)" % name, "](%s)" % name)
+    text = text.replace("](results/figures/", "](../results/figures/")
+    text = text.replace("](results/device_table.md)", "](../results/device_table.md)")
     return text
 
 
