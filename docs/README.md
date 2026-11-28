@@ -27,7 +27,7 @@ sudo apt-get install -y ngspice
 python3 scripts/run_design.py --check   # 7 个测试台 + 4 张图 + 10 项判定，不达标退出码 1
 ```
 
-成结落在 `results/`：`metrics.json`（指标）、`device_table.md`（工作点）、`figures/`（Bode/阶跃/摆幅/ICMR，png+svg）、`raw/`（wrdata 原始数据）、`netlists/`（本次实际网表）。
+产物落在 `results/`：`metrics.json`（指标）、`device_table.md`（工作点）、`figures/`（Bode/阶跃/摆幅/ICMR，png+svg）、`raw/`（wrdata 原始数据）、`netlists/`（本次实际网表）。
 
 ## 飞书套装
 
