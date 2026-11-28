@@ -14,8 +14,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install ngspice
-        run: sudo apt-get update && sudo apt-get install -y ngspice
+      - name: Install ngspice and CJK fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ngspice fonts-noto-cjk
 
       - uses: actions/setup-python@v5
         with:
@@ -27,10 +29,13 @@ jobs:
       - name: Run the design and check every spec
         run: python scripts/run_design.py --check
 
+      - name: Draw topology and design-flow diagrams
+        run: python scripts/make_diagrams.py
+
       - name: Build the single complete project document
         run: python scripts/build_doc.py
 
-      - name: Upload waveforms and metrics
+      - name: Upload waveforms, diagrams and metrics
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -39,13 +44,14 @@ jobs:
             results/metrics.json
             results/device_table.md
             results/figures/*.png
+            docs/images/*.png
             docs/PROJECT_DOC.md
 
-      # 把本次运行生成的指标、波形（svg）与完整文档回写仓库
+      # 把本次运行生成的指标、波形与配图（svg）回写仓库
       - name: Commit refreshed results
         if: always() && github.event_name == 'push'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore(ci): refresh metrics, figures and project doc"
-          file_pattern: "results/metrics.json results/device_table.md results/figures/*.svg docs/PROJECT_DOC.md"
+          commit_message: "chore(ci): refresh metrics, figures, diagrams and project doc"
+          file_pattern: "results/metrics.json results/device_table.md results/figures/*.svg docs/images/*.svg docs/PROJECT_DOC.md"
           skip_dirty_check: false
