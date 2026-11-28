@@ -41,6 +41,15 @@ def demote(text, levels):
     return "\n".join(out)
 
 
+def fix_links(text):
+    """README 里的链接是相对仓库根写的，拼进 docs/PROJECT_DOC.md 后要换成相对 docs/ 的路径。"""
+    text = re.sub(r"\((?:\\./)?docs/images/", "(images/", text)
+    text = re.sub(r"\((?:\\./)?docs/([A-Za-z0-9_]+\\.md)", r"(\\1", text)
+    text = re.sub(r"(?<!\\.\\./)results/figures/", "../results/figures/", text)
+    text = re.sub(r"\((?:\\./)?results/device_table\\.md", "(../results/device_table.md", text)
+    return text
+
+
 def main():
     chunks = [
         "# 两级米勒补偿 CMOS 运算放大器　完整项目文档",
@@ -53,13 +62,14 @@ def main():
         path = os.path.join(ROOT, rel)
         if not os.path.exists(path):
             continue
-        with open(path) as fh:
+        with open(path, encoding="utf-8") as fh:
             body = demote(fh.read().strip(), levels)
-        body = body.replace("../results/figures/", "../results/figures/")
+        if rel == "README.md":
+            body = fix_links(body)
         chunks += [f"## {HEAD[rel]}", "", body, "", "---", ""]
 
     out_path = os.path.join(ROOT, "docs", "PROJECT_DOC.md")
-    with open(out_path, "w") as fh:
+    with open(out_path, "w", encoding="utf-8") as fh:
         fh.write("\n".join(chunks).rstrip() + "\n")
     print(f"wrote {out_path} ({os.path.getsize(out_path)} bytes)")
 
