@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="717.84pt" height="242.64pt" viewBox="0 0 717.84 242.64" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T08:38:19.047885</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 242.64 
+L 717.84 242.64 
+L 717.84 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 122.300067 110.485385 
+Q 126.701432 110.485385 129.984762 110.485385 
+" clip-path="url(#p563ef31bc8)" style="fill: none; stroke: #8a949e; stroke-linecap: round"/>
+    <path d="M 126.784762 108.885385 
+L 129.984762 110.485385 
+L 126.784762 112.085385 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #8a949e; stroke: #8a949e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 238.941529 110.485385 
+Q 243.342893 110.485385 246.626224 110.485385 
+" clip-path="url(#p563ef31bc8)" style="fill: none; stroke: #8a949e; stroke-linecap: round"/>
+    <path d="M 243.426224 108.885385 
+L 246.626224 110.485385 
+L 243.426224 112.085385 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #8a949e; stroke: #8a949e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 355.582991 110.485385 
+Q 359.984355 110.485385 363.267686 110.485385 
+" clip-path="url(#p563ef31bc8)" style="fill: none; stroke: #8a949e; stroke-linecap: round"/>
+    <path d="M 360.067686 108.885385 
+L 363.267686 110.485385 
+L 360.067686 112.085385 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #8a949e; stroke: #8a949e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 472.224453 110.485385 
+Q 476.625817 110.485385 479.909148 110.485385 
+" clip-path="url(#p563ef31bc8)" style="fill: none; stroke: #8a949e; stroke-linecap: round"/>
+    <path d="M 476.709148 108.885385 
+L 479.909148 110.485385 
+L 476.709148 112.085385 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #8a949e; stroke: #8a949e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 588.865915 110.485385 
+Q 593.267279 110.485385 596.550609 110.485385 
+" clip-path="url(#p563ef31bc8)" style="fill: none; stroke: #8a949e; stroke-linecap: round"/>
+    <path d="M 593.350609 108.885385 
+L 596.550609 110.485385 
+L 593.350609 112.085385 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #8a949e; stroke: #8a949e; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 22.15334 157.724308 
+L 114.613036 157.724308 
+Q 120.302863 157.724308 120.302863 150.790154 
+L 120.302863 70.180615 
+Q 120.302863 63.246462 114.613036 63.246462 
+L 22.15334 63.246462 
+Q 16.463513 63.246462 16.463513 70.180615 
+L 16.463513 150.790154 
+Q 16.463513 157.724308 22.15334 157.724308 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #eef3f9; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 138.794802 157.724308 
+L 231.254497 157.724308 
+Q 236.944325 157.724308 236.944325 150.790154 
+L 236.944325 70.180615 
+Q 236.944325 63.246462 231.254497 63.246462 
+L 138.794802 63.246462 
+Q 133.104975 63.246462 133.104975 70.180615 
+L 133.104975 150.790154 
+Q 133.104975 157.724308 138.794802 157.724308 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #eef3f9; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 255.436264 157.724308 
+L 347.895959 157.724308 
+Q 353.585787 157.724308 353.585787 150.790154 
+L 353.585787 70.180615 
+Q 353.585787 63.246462 347.895959 63.246462 
+L 255.436264 63.246462 
+Q 249.746437 63.246462 249.746437 70.180615 
+L 249.746437 150.790154 
+Q 249.746437 157.724308 255.436264 157.724308 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #eef3f9; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 372.077726 157.724308 
+L 464.537421 157.724308 
+Q 470.227249 157.724308 470.227249 150.790154 
+L 470.227249 70.180615 
+Q 470.227249 63.246462 464.537421 63.246462 
+L 372.077726 63.246462 
+Q 366.387898 63.246462 366.387898 70.180615 
+L 366.387898 150.790154 
+Q 366.387898 157.724308 372.077726 157.724308 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #eef3f9; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 488.719188 157.724308 
+L 581.178883 157.724308 
+Q 586.868711 157.724308 586.868711 150.790154 
+L 586.868711 70.180615 
+Q 586.868711 63.246462 581.178883 63.246462 
+L 488.719188 63.246462 
+Q 483.02936 63.246462 483.02936 70.180615 
+L 483.02936 150.790154 
+Q 483.02936 157.724308 488.719188 157.724308 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #f7f4fa; stroke: #ddd2e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 605.36065 157.724308 
+L 697.820345 157.724308 
+Q 703.510173 157.724308 703.510173 150.790154 
+L 703.510173 70.180615 
+Q 703.510173 63.246462 697.820345 63.246462 
+L 605.36065 63.246462 
+Q 599.670822 63.246462 599.670822 70.180615 
+L 599.670822 150.790154 
+Q 599.670822 157.724308 605.36065 157.724308 
+z
+" clip-path="url(#p563ef31bc8)" style="fill: #f7f4fa; stroke: #ddd2e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="68.383188" y="104.560923" transform="rotate(-0 68.383188 104.560923)">① 规格分解</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(53.213969 120.913385)">10 项指标</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(47.383188 127.913385)">相互约束检查</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="185.02465" y="104.560923" transform="rotate(-0 185.02465 104.560923)">② 解析手算</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(161.231212 120.251666)">gm/Id + 平方律</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(163.226212 128.161666)">给出 W/L 初值</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="301.666112" y="104.560923" transform="rotate(-0 301.666112 104.560923)">③ 网表生成</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(284.939393 120.913385)">7 个测试台</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(277.166112 127.913385)">由尺寸字典生成</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="418.307574" y="103.976822" transform="rotate(-0 418.307574 103.976822)">④ ngspice 仿真</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(386.74687 120.706666)">OP / AC / DC / TRAN</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(392.102964 128.120103)">wrdata 原始数据</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="534.949036" y="104.560923" transform="rotate(-0 534.949036 104.560923)">⑤ 指标判定</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(520.949036 120.706666)">脚本重算</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(507.949817 127.706666)">10 行 PASS / FAIL</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="651.590497" y="104.27147" transform="rotate(-0 651.590497 104.27147)">⑥ 迭代 / 交付</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(634.090497 120.913385)">改尺寸重跑</text>
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(630.810341 127.913385)">图 + 报告 + CI</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f4e79" x="17.88597" y="29.160541" transform="rotate(-0 17.88597 29.160541)">一条命令闭环：python3 scripts/run_design.py --check</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(17.88597 205.508923)">任何一步都可以单独重跑：design_sizing.py 手算、amp_tb.py 生成网表、metrics.py 重算指标；</text>
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; fill: #52606d" transform="translate(17.88597 218.408923)">CI 每次 push 自动跑完并把结果回写仓库。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p563ef31bc8">
+   <rect x="8.64" y="8.64" width="700.56" height="225.36"/>
+  </clipPath>
+ </defs>
+</svg>

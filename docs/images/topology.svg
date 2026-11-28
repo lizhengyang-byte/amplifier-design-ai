@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="689.04pt" height="399.058071pt" viewBox="0 0 689.04 399.058071" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T08:38:18.841413</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 399.058071 
+L 689.04 399.058071 
+L 689.04 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 57.6225 36.981964 
+L 631.4175 36.981964 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #1f4e79; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 141.5925 349.636982 
+L 631.4175 349.636982 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.8; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 143.69175 66.208412 
+L 143.69175 36.981964 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 261.9495 66.208412 
+L 261.9495 36.981964 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 143.69175 134.176894 
+L 143.69175 125.340991 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 261.9495 134.176894 
+L 261.9495 125.340991 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 143.69175 209.621909 
+L 261.9495 209.621909 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 187.07625 209.621909 
+L 187.07625 240.887411 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 187.07625 283.02787 
+L 187.07625 293.902827 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 187.07625 334.683916 
+L 187.07625 349.636982 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 442.485 149.12996 
+L 442.485 115.145719 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 442.485 66.208412 
+L 442.485 36.981964 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 442.485 223.89529 
+L 442.485 349.636982 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 269.546831 166.12208 
+Q 328.773566 166.12208 386.770463 166.12208 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 383.170463 164.32208 
+L 386.770463 166.12208 
+L 383.170463 167.92208 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #8a949e; stroke: #8a949e; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 496.964087 183.114201 
+Q 542.197926 183.114201 585.866517 183.114201 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke: #1f4e79; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 582.266517 181.314201 
+L 585.866517 183.114201 
+L 582.266517 184.914201 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #1f4e79; stroke: #1f4e79; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 261.9495 132.137839 
+L 261.9495 247.684259 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7b6a8c; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 261.9495 247.684259 
+L 299.03625 259.918586 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7b6a8c; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 494.96625 194.668843 
+L 494.96625 259.918586 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7b6a8c; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 494.96625 259.918586 
+L 438.98625 259.918586 
+" clip-path="url(#pbb7964ceb6)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7b6a8c; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 103.806 116.505088 
+L 301.83525 116.505088 
+Q 307.43325 116.505088 307.43325 111.06761 
+L 307.43325 70.286521 
+Q 307.43325 64.849042 301.83525 64.849042 
+L 103.806 64.849042 
+Q 98.208 64.849042 98.208 70.286521 
+L 98.208 111.06761 
+Q 98.208 116.505088 103.806 116.505088 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f3f6fa; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 103.806 191.270419 
+L 182.87775 191.270419 
+Q 188.47575 191.270419 188.47575 185.83294 
+L 188.47575 139.614372 
+Q 188.47575 134.176894 182.87775 134.176894 
+L 103.806 134.176894 
+Q 98.208 134.176894 98.208 139.614372 
+L 98.208 185.83294 
+Q 98.208 191.270419 103.806 191.270419 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f3f6fa; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 222.7635 191.270419 
+L 301.83525 191.270419 
+Q 307.43325 191.270419 307.43325 185.83294 
+L 307.43325 139.614372 
+Q 307.43325 134.176894 301.83525 134.176894 
+L 222.7635 134.176894 
+Q 217.1655 134.176894 217.1655 139.614372 
+L 217.1655 185.83294 
+Q 217.1655 191.270419 222.7635 191.270419 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f3f6fa; stroke: #c8d2dd; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 121.29975 284.387239 
+L 245.85525 284.387239 
+Q 251.45325 284.387239 251.45325 278.949761 
+L 251.45325 244.96552 
+Q 251.45325 239.528041 245.85525 239.528041 
+L 121.29975 239.528041 
+Q 115.70175 239.528041 115.70175 244.96552 
+L 115.70175 278.949761 
+Q 115.70175 284.387239 121.29975 284.387239 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #fbf7f0; stroke: #e8d9c3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 159.786 336.043286 
+L 221.364 336.043286 
+Q 226.962 336.043286 226.962 330.605807 
+L 226.962 297.980936 
+Q 226.962 292.543457 221.364 292.543457 
+L 159.786 292.543457 
+Q 154.188 292.543457 154.188 297.980936 
+L 154.188 330.605807 
+Q 154.188 336.043286 159.786 336.043286 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #fbf7f0; stroke: #e8d9c3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 394.20225 225.25466 
+L 490.76775 225.25466 
+Q 496.36575 225.25466 496.36575 219.817181 
+L 496.36575 153.208069 
+Q 496.36575 147.77059 490.76775 147.77059 
+L 394.20225 147.77059 
+Q 388.60425 147.77059 388.60425 153.208069 
+L 388.60425 219.817181 
+Q 388.60425 225.25466 394.20225 225.25466 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f3f8f4; stroke: #cfe0d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 394.20225 116.505088 
+L 490.76775 116.505088 
+Q 496.36575 116.505088 496.36575 111.06761 
+L 496.36575 70.286521 
+Q 496.36575 64.849042 490.76775 64.849042 
+L 394.20225 64.849042 
+Q 388.60425 64.849042 388.60425 70.286521 
+L 388.60425 111.06761 
+Q 388.60425 116.505088 394.20225 116.505088 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f3f8f4; stroke: #cfe0d4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 303.23475 303.418414 
+L 434.78775 303.418414 
+Q 440.38575 303.418414 440.38575 297.980936 
+L 440.38575 263.996695 
+Q 440.38575 258.559216 434.78775 258.559216 
+L 303.23475 258.559216 
+Q 297.63675 258.559216 297.63675 263.996695 
+L 297.63675 297.980936 
+Q 297.63675 303.418414 303.23475 303.418414 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f7f4fa; stroke: #ddd2e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 541.14975 116.505088 
+L 634.2165 116.505088 
+Q 639.8145 116.505088 639.8145 111.06761 
+L 639.8145 70.286521 
+Q 639.8145 64.849042 634.2165 64.849042 
+L 541.14975 64.849042 
+Q 535.55175 64.849042 535.55175 70.286521 
+L 535.55175 111.06761 
+Q 535.55175 116.505088 541.14975 116.505088 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #f7f4fa; stroke: #ddd2e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f4e79" x="52.0245" y="40.401964" transform="rotate(-0 52.0245 40.401964)">VDD</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #52606d" x="637.0155" y="353.056982" transform="rotate(-0 637.0155 353.056982)">VSS</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f2933" x="12.13875" y="17.88" transform="rotate(-0 12.13875 17.88)">两级米勒补偿 CMOS OTA · 0.18 µm / 1.8 V / 0.80 mW</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="202.820625" y="86.521079" transform="rotate(-0 202.820625 86.521079)">M3 / M4　PMOS 电流镜负载</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="202.820625" y="101.966249" transform="rotate(-0 202.820625 101.966249)">M3 二极管接法 → n1 / n2</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="143.341875" y="158.857123" transform="rotate(-0 143.341875 158.857123)">M1</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="143.341875" y="174.219559" transform="rotate(-0 143.341875 174.219559)">NMOS 输入</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="262.299375" y="158.857123" transform="rotate(-0 262.299375 158.857123)">M2</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="262.299375" y="174.219559" transform="rotate(-0 262.299375 174.219559)">NMOS 输入</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="130.3965" y="203.508212" transform="rotate(-0 130.3965 203.508212)">inp</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f2933" x="248.65425" y="203.508212" transform="rotate(-0 248.65425 203.508212)">inn</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="183.5775" y="258.091107" transform="rotate(-0 183.5775 258.091107)">M5C　尾电流共栅</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="183.5775" y="273.453543" transform="rotate(-0 183.5775 273.453543)">栅压 vbn</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="190.575" y="310.426838" transform="rotate(-0 190.575 310.426838)">M5</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="190.575" y="325.789274" transform="rotate(-0 190.575 325.789274)">k5·Iref</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="442.485" y="182.646092" transform="rotate(-0 442.485 182.646092)">M7</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="442.485" y="198.008528" transform="rotate(-0 442.485 198.008528)">NMOS 共源</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="442.485" y="86.810532" transform="rotate(-0 442.485 86.810532)">M6</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="442.485" y="102.172968" transform="rotate(-0 442.485 102.172968)">PMOS 电流源</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="327.02625" y="158.425232" transform="rotate(-0 327.02625 158.425232)">n2 → 第二级栅</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #1f4e79" x="595.0305" y="186.724201" transform="rotate(-0 595.0305 186.724201)">out</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f4e79" x="489.36825" y="176.037038" transform="rotate(-0 489.36825 176.037038)">out</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="369.01125" y="276.671032" transform="rotate(-0 369.01125 276.671032)">Cc 12 pF + Rz 3 kΩ</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="369.01125" y="292.484718" transform="rotate(-0 369.01125 292.484718)">Miller 补偿</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #7b6a8c" x="302.535" y="249.562998" transform="rotate(-0 302.535 249.562998)">跨接 n2–out，零点推入 LHP</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f2933" x="587.683125" y="86.810532" transform="rotate(-0 587.683125 86.810532)">M9 + MP0</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="587.683125" y="102.172968" transform="rotate(-0 587.683125 102.172968)">第二级偏置支路</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #52606d" x="588.033" y="132.860361" transform="rotate(-0 588.033 132.860361)">Iref 18.7 µA · 6× 镜像</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 143.69175 127.719888 
+C 144.341266 127.719888 144.964266 127.469232 145.423543 127.023125 
+C 145.88282 126.577018 146.140875 125.971882 146.140875 125.340991 
+C 146.140875 124.7101 145.88282 124.104964 145.423543 123.658857 
+C 144.964266 123.21275 144.341266 122.962094 143.69175 122.962094 
+C 143.042234 122.962094 142.419234 123.21275 141.959957 123.658857 
+C 141.50068 124.104964 141.242625 124.7101 141.242625 125.340991 
+C 141.242625 125.971882 141.50068 126.577018 141.959957 127.023125 
+C 142.419234 127.469232 143.042234 127.719888 143.69175 127.719888 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #ffffff; stroke: #1f4e79; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 261.9495 127.719888 
+C 262.599016 127.719888 263.222016 127.469232 263.681293 127.023125 
+C 264.14057 126.577018 264.398625 125.971882 264.398625 125.340991 
+C 264.398625 124.7101 264.14057 124.104964 263.681293 123.658857 
+C 263.222016 123.21275 262.599016 122.962094 261.9495 122.962094 
+C 261.299984 122.962094 260.676984 123.21275 260.217707 123.658857 
+C 259.75843 124.104964 259.500375 124.7101 259.500375 125.340991 
+C 259.500375 125.971882 259.75843 126.577018 260.217707 127.023125 
+C 260.676984 127.469232 261.299984 127.719888 261.9495 127.719888 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #ffffff; stroke: #1f4e79; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 187.07625 212.000806 
+C 187.725766 212.000806 188.348766 211.75015 188.808043 211.304043 
+C 189.26732 210.857936 189.525375 210.2528 189.525375 209.621909 
+C 189.525375 208.991018 189.26732 208.385882 188.808043 207.939775 
+C 188.348766 207.493668 187.725766 207.243012 187.07625 207.243012 
+C 186.426734 207.243012 185.803734 207.493668 185.344457 207.939775 
+C 184.88518 208.385882 184.627125 208.991018 184.627125 209.621909 
+C 184.627125 210.2528 184.88518 210.857936 185.344457 211.304043 
+C 185.803734 211.75015 186.426734 212.000806 187.07625 212.000806 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #ffffff; stroke: #1f4e79; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 187.07625 290.844245 
+C 187.725766 290.844245 188.348766 290.59359 188.808043 290.147482 
+C 189.26732 289.701375 189.525375 289.096239 189.525375 288.465348 
+C 189.525375 287.834457 189.26732 287.229321 188.808043 286.783214 
+C 188.348766 286.337107 187.725766 286.086451 187.07625 286.086451 
+C 186.426734 286.086451 185.803734 286.337107 185.344457 286.783214 
+C 184.88518 287.229321 184.627125 287.834457 184.627125 288.465348 
+C 184.627125 289.096239 184.88518 289.701375 185.344457 290.147482 
+C 185.803734 290.59359 186.426734 290.844245 187.07625 290.844245 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #ffffff; stroke: #1f4e79; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 494.96625 185.493098 
+C 495.615766 185.493098 496.238766 185.242442 496.698043 184.796335 
+C 497.15732 184.350228 497.415375 183.745092 497.415375 183.114201 
+C 497.415375 182.48331 497.15732 181.878174 496.698043 181.432067 
+C 496.238766 180.98596 495.615766 180.735304 494.96625 180.735304 
+C 494.316734 180.735304 493.693734 180.98596 493.234457 181.432067 
+C 492.77518 181.878174 492.517125 182.48331 492.517125 183.114201 
+C 492.517125 183.745092 492.77518 184.350228 493.234457 184.796335 
+C 493.693734 185.242442 494.316734 185.493098 494.96625 185.493098 
+z
+" clip-path="url(#pbb7964ceb6)" style="fill: #ffffff; stroke: #1f4e79; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_29">
+    <g id="patch_18">
+     <path d="M 134.733 122.062882 
+L 145.653 122.062882 
+L 145.653 112.462882 
+L 134.733 112.462882 
+z
+" style="fill: #ffffff; opacity: 0.85"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f4e79" x="140.193" y="120.302882" transform="rotate(-0 140.193 120.302882)">n1</text>
+   </g>
+   <g id="text_30">
+    <g id="patch_19">
+     <path d="M 259.98825 122.062882 
+L 270.90825 122.062882 
+L 270.90825 112.462882 
+L 259.98825 112.462882 
+z
+" style="fill: #ffffff; opacity: 0.85"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f4e79" x="265.44825" y="120.302882" transform="rotate(-0 265.44825 120.302882)">n2</text>
+   </g>
+   <g id="text_31">
+    <g id="patch_20">
+     <path d="M 183.363875 203.625061 
+L 193.587625 203.625061 
+L 193.587625 194.025061 
+L 183.363875 194.025061 
+z
+" style="fill: #ffffff; opacity: 0.85"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #1f4e79" x="188.47575" y="201.865061" transform="rotate(-0 188.47575 201.865061)">ns</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_21">
+     <path d="M 166.91625 293.265348 
+L 177.38 293.265348 
+L 177.38 283.665348 
+L 166.91625 283.665348 
+z
+" style="fill: #ffffff; opacity: 0.85"/>
+    </g>
+    <text style="font-size: 8px; font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #1f4e79" x="176.58" y="291.505348" transform="rotate(-0 176.58 291.505348)">nx</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbb7964ceb6">
+   <rect x="8.64" y="9.794571" width="671.76" height="380.6235"/>
+  </clipPath>
+ </defs>
+</svg>
