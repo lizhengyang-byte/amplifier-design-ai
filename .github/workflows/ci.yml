@@ -27,6 +27,9 @@ jobs:
       - name: Run the design and check every spec
         run: python scripts/run_design.py --check
 
+      - name: Build the single complete project document
+        run: python scripts/build_doc.py
+
       - name: Upload waveforms and metrics
         if: always()
         uses: actions/upload-artifact@v4
@@ -36,12 +39,13 @@ jobs:
             results/metrics.json
             results/device_table.md
             results/figures/*.png
+            docs/PROJECT_DOC.md
 
-      # 把本次运行生成的指标与波形（svg）回写仓库，README/报告里的图直接可看
+      # 把本次运行生成的指标、波形（svg）与完整文档回写仓库
       - name: Commit refreshed results
         if: always() && github.event_name == 'push'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore(ci): refresh metrics and figures"
-          file_pattern: "results/metrics.json results/device_table.md results/figures/*.svg"
+          commit_message: "chore(ci): refresh metrics, figures and project doc"
+          file_pattern: "results/metrics.json results/device_table.md results/figures/*.svg docs/PROJECT_DOC.md"
           skip_dirty_check: false
