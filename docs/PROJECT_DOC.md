@@ -19,7 +19,7 @@
 <img alt="license" src="https://img.shields.io/badge/license-MIT-555">
 </p>
 
-![电路总览](docs/images/topology.svg)
+![电路总览](images/topology.svg)
 
 - 设计者：李尚儒（成都锦城学院 · 工程管理）
 - 工具链：Python 3.12 + ngspice 36 + numpy / scipy / matplotlib（全部开源，无商业 license 依赖）
@@ -73,7 +73,7 @@
 
 ### 3. 架构解读
 
-![两级米勒补偿拓扑](docs/images/topology.svg)
+![两级米勒补偿拓扑](images/topology.svg)
 
 整颗电路只有四个功能块，每个块都为一个明确的指标服务：
 
@@ -107,13 +107,13 @@
 | M6 | 53 / 4.0 | 第二级 PMOS 电流源 | VCM | 0.9 V | 输入共模 |
 | M7 | 9.83 / 4.0 | 第二级 NMOS 共源 | VDD | 1.8 V | 电源 |
 
-13 只管子的完整工作点（gm、gds、Id、Vdsat、gm/Id）见 [`results/device_table.md`](results/device_table.md)。
+13 只管子的完整工作点（gm、gds、Id、Vdsat、gm/Id）见 [`results/device_table.md`](../results/device_table.md)。
 
 ---
 
 ### 4. 设计方法：AI 参与的六步闭环
 
-![六步闭环](docs/images/design-flow.svg)
+![六步闭环](images/design-flow.svg)
 
 AI 被嵌进每一步的决策与验证里，而不是只"帮忙写点代码"：
 
@@ -137,28 +137,28 @@ AI 被嵌进每一步的决策与验证里，而不是只"帮忙写点代码"：
 
 #### 5.1 开环频率响应
 
-![Bode](results/figures/bode.svg)
+![Bode](../results/figures/bode.svg)
 
 低频增益 84.6 dB，主极点后以 −20 dB/dec 单极点滚降穿过 0 dB（GBW = 10.97 MHz），
 相位在 GBW 处为 −103.5°，即 **PM = 76.5°**。曲线平滑无二次拐点，说明 Cc 的极点分离是有效的。
 
 #### 5.2 单位增益阶跃响应
 
-![Step](results/figures/step.svg)
+![Step](../results/figures/step.svg)
 
 1 V 阶跃、2 pF 负载下，输出单调上升、无明显过冲，10–90 % 上升沿对应 **SR = 6.08 V/µs**，1 % 建立时间 **185 ns**。
 SR 用割线法计算而非 max(dv/dt)，避免被边沿数值尖峰虚高。
 
 #### 5.3 输出摆幅
 
-![Swing](results/figures/swing.svg)
+![Swing](../results/figures/swing.svg)
 
 跟随器直流扫描 0.18–1.60 V 区间内保持 1 % 线性跟随，即 **1.42 Vpp**；相对 1.8 V 电源上下各留约 0.2 V
 给 M6 / M7 的 Vdsat，保证两管仍在饱和区。
 
 #### 5.4 输入共模范围
 
-![ICMR](results/figures/icmr.svg)
+![ICMR](../results/figures/icmr.svg)
 
 0.68–1.51 V 全范围内所有管子保持饱和（判据：Vns > 1.1·Vdsat5 且 Vn1 − Vns > 1.1·Vdsat1），
 覆盖 0.9 V 标称共模点上下各约 0.6 V。
@@ -202,10 +202,10 @@ python3 scripts/run_design.py        # 用初值仿真，看差距，再迭代�
 | 文档 | 内容 | 位置 |
 | --- | --- | --- |
 | 产品介绍书（本文） | 定位、指标、架构、方法、结果、复现 | `README.md` |
-| 规格书 | 10 项指标的来源、测量定义、测试台接法 | [`docs/spec.md`](docs/spec.md) |
-| 设计报告 | 完整推导、迭代记录、每次改尺寸的动机与结果 | [`docs/design_report.md`](docs/design_report.md) |
-| 完整版项目文档 | 上述文档合并为单一可分发文件（CI 自动生成） | [`docs/PROJECT_DOC.md`](docs/PROJECT_DOC.md) |
-| 文档总览 | 各文档的分工与阅读顺序 | [`docs/README.md`](docs/README.md) |
+| 规格书 | 10 项指标的来源、测量定义、测试台接法 | [`docs/spec.md`](spec.md) |
+| 设计报告 | 完整推导、迭代记录、每次改尺寸的动机与结果 | [`docs/design_report.md`](design_report.md) |
+| 完整版项目文档 | 上述文档合并为单一可分发文件（CI 自动生成） | [`docs/PROJECT_DOC.md`](PROJECT_DOC.md) |
+| 文档总览 | 各文档的分工与阅读顺序 | [`docs/README.md`](README.md) |
 | 配图脚本 | 本 README 中拓扑图与流程图的可重绘源码 | [`scripts/make_diagrams.py`](scripts/make_diagrams.py) |
 
 同样的内容在飞书「放大器设计」文件夹里有一份在线阅读版（文档 + 波形图），便于评审与分享。
